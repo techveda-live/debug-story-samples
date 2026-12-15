@@ -4,7 +4,7 @@
  * annotated with counted_by, before and after the counter is set?
  *
  * Companion to the TECH VEDA Debug Story
- * "Buffer Overflow in memcpy on a Raspberry Pi 4".
+ * "Linux memcpy Buffer Overflow on Raspberry Pi 4: Root Cause and Fix".
  */
 #include <stdio.h>
 #include <stdlib.h>

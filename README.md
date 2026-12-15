@@ -11,7 +11,7 @@ you can clone it and run the samples without copying from the page.
 
 | Directory | Article | What it shows | Runs in |
 |---|---|---|---|
-| [buffer-overflow-in-memcpy-raspberry-pi-4](buffer-overflow-in-memcpy-raspberry-pi-4/) | [Buffer Overflow in memcpy on a Raspberry Pi 4: Which Size Did the Kernel Check Against?](https://www.techveda.live/2026/12/15/buffer-overflow-in-memcpy-raspberry-pi-4/) | The size a compiler reports for a `counted_by` flexible array before and after the counter is set | User space |
+| [buffer-overflow-in-memcpy-raspberry-pi-4](buffer-overflow-in-memcpy-raspberry-pi-4/) | [Linux memcpy Buffer Overflow on Raspberry Pi 4: Root Cause and Fix](https://www.techveda.live/2026/12/15/buffer-overflow-in-memcpy-raspberry-pi-4/) | The size a compiler reports for a `counted_by` flexible array before and after the counter is set | User space |
 
 ## How to use
 
