@@ -16,7 +16,7 @@ you can clone it and run the samples without copying from the page.
 ## How to use
 
 ```
-git clone https://github.com/tuxtrons/debug-story-samples.git
+git clone https://github.com/techveda-live/debug-story-samples.git
 cd debug-story-samples/<directory>
 make run
 ```
