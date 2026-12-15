@@ -1,8 +1,7 @@
 # counted_by: the compiler's view of a flexible array
 
-Companion to the TECH VEDA Debug Story **"Buffer Overflow in memcpy on a
-Raspberry Pi 4: Which Size Did the Kernel Check Against?"** on
-[techveda.live](https://www.techveda.live).
+Companion to the TECH VEDA Debug Story
+[Buffer Overflow in memcpy on a Raspberry Pi 4: Which Size Did the Kernel Check Against?](https://www.techveda.live/2026/12/15/buffer-overflow-in-memcpy-raspberry-pi-4/).
 
 **Runs in user space. Safe on any machine.** It is an illustration of how a
 compiler derives the size of an annotated flexible array. It is not a
